@@ -1,0 +1,6 @@
+{
+  "trained_until": "2026-12-16",
+  "model": "student.model:build_model",
+  "init": null,
+  "created": "2026-12-17T21:09:28.127712+01:00"
+}
